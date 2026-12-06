@@ -2691,3 +2691,8 @@ body { font-size: clamp(19px, 1.15vw, 24px); }
 @media (max-width: 1500px) {
   .menu-mentor { display: none; }
 }
+
+
+@media (max-width: 1700px) {
+  .menu-mentor { display: none; }
+}
